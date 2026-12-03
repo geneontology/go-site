@@ -16,7 +16,7 @@
 - database: AGRICOLA_ID
   name: AGRICultural OnLine Access
   generic_urls:
-    - http://agricola.nal.usda.g ov/
+    - http://agricola.nal.usda.gov/
   entity_types:
     - type_name: entity
       type_id: BET:0000000
@@ -1578,6 +1578,7 @@
   name: Ontology for Biomedical Investigations
   generic_urls:
     - http://obi-ontology.org/
+  rdf_uri_prefix: http://purl.obolibrary.org/obo/OBI_
   entity_types:
     - type_name: entity
       type_id: BET:0000000
@@ -1674,6 +1675,7 @@
     - type_name: entity
       type_id: BET:0000000
       example_id: PATO:0001420
+      url_syntax: http://purl.obolibrary.org/obo/PATO_[example_id]
       example_url: http://purl.obolibrary.org/obo/PATO_0001420
 - database: PATRIC
   name: PathoSystems Resource Integration Center
@@ -1947,6 +1949,7 @@
     - MI
   generic_urls:
     - http://www.psidev.info/
+  rdf_uri_prefix: http://purl.obolibrary.org/obo/MI_
   entity_types:
     - type_name: entity
       type_id: BET:0000000
@@ -1959,6 +1962,7 @@
     - MOD
   generic_urls:
     - http://www.psidev.info/groups/protein-modifications
+  rdf_uri_prefix: http://purl.obolibrary.org/obo/MOD_
   entity_types:
     - type_name: entity
       type_id: BET:0000000
