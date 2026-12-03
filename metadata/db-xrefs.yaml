@@ -1578,11 +1578,13 @@
   name: Ontology for Biomedical Investigations
   generic_urls:
     - http://obi-ontology.org/
+  rdf_uri_prefix: http://purl.obolibrary.org/obo/OBI_
   entity_types:
     - type_name: entity
       type_id: BET:0000000
       id_syntax: \d{7}
       example_id: OBI:0000038
+      url_syntax: http://purl.obolibrary.org/obo/OBI_[example_id]
       example_url: http://purl.obolibrary.org/obo/OBI_0000038
 - database: OBO_SF_PO
   name: Source Forge OBO Plant Ontology (PO) term request tracker
@@ -1673,6 +1675,7 @@
     - type_name: entity
       type_id: BET:0000000
       example_id: PATO:0001420
+      url_syntax: http://purl.obolibrary.org/obo/PATO_[example_id]
       example_url: http://purl.obolibrary.org/obo/PATO_0001420
 - database: PATRIC
   name: PathoSystems Resource Integration Center
@@ -1946,6 +1949,7 @@
     - MI
   generic_urls:
     - http://www.psidev.info/
+  rdf_uri_prefix: http://purl.obolibrary.org/obo/MI_
   entity_types:
     - type_name: entity
       type_id: BET:0000000
@@ -1958,11 +1962,12 @@
     - MOD
   generic_urls:
     - http://www.psidev.info/groups/protein-modifications
+  rdf_uri_prefix: http://purl.obolibrary.org/obo/MOD_
   entity_types:
     - type_name: entity
       type_id: BET:0000000
-      url_syntax: http://purl.obolibrary.org/obo/[example_id]
-      example_id: MOD_00219
+      url_syntax: http://purl.obolibrary.org/obo/MOD_[example_id]
+      example_id: MOD:00219
       example_url: http://purl.obolibrary.org/obo/MOD_00219
 - database: PSORT
   name: PSORT protein subcellular localization databases and prediction tools for bacteria
