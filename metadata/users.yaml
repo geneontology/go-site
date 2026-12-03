@@ -4149,7 +4149,7 @@
 -
   accounts:
     github: alexsign
-  nickname: 'Alex Signoretti'
+  nickname: 'Alex Ignatckenk'
   organization: UniProt
   uri: 'GOC:alexsign'
   xref: 'GOC:alexsign'
@@ -4159,3 +4159,19 @@
   nickname: 'Gene Godbold'
   uri: 'GOC:ggodbold'
   xref: 'GOC:ggodbold'
+-
+  accounts:
+    github: supermanu74
+  authorizations:
+    go-ai-hub:
+      allow-admin: false
+      allow-login: true
+    noctua:
+      go:
+        allow-edit: true
+        allow-admin: false
+  groups:
+    - 'http://geneontology.org'
+  nickname: 'Emmanuel Boutet'
+  organization: UniProt
+  uri: 'https://orcid.org/0000-0002-3743-4203'
