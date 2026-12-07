@@ -67,6 +67,7 @@ For more details for GOC members on how to create rules, see [SOP.md](SOP.md)
  * <a href="#gorule0000063">GORULE:0000063 Annotations using ISS/ISA/ISO evidence should refer to a gene product (in the 'with' column)</a>
  * <a href="#gorule0000064">GORULE:0000064 TreeGrafter IEAs should be filtered for GO reference species</a>
  * <a href="#gorule0000065">GORULE:0000065 Annotations to term that are candidates for obsoletion should be produce a warning</a>
+ * <a href="#gorule0000066">GORULE:0000066 Annotations to entities whose type is not in biological_entity_mapping.yaml are filtered</a>
 
 
 
@@ -1049,3 +1050,27 @@ Terms scheduled for obsoletion are identified by the subset gocheck_obsoletion_c
 New annotations should not be made to these terms, and existing annotations should be removed or replaced.
 
 Error report: <group>.report.md
+
+<a name="gorule0000066"/>
+
+## Annotations to entities whose type is not in biological_entity_mapping.yaml are filtered
+
+ * id: [GORULE:0000066](https://github.com/geneontology/go-site/blob/master/metadata/rules/gorule-0000066.md)
+ * status: proposed
+
+
+
+This rule applies to both GAF and GPI upstream files. Each annotated entity is described with an entity type: in GAF 2.2 column 12 (a label), or in GPI 2.0 column 5 (an ontology identifier); GPAD annotations take the entity type of the corresponding entry in the GPI. Contributing databases may use granular types, for example `SO:0000391 "U1_snRNA"`, `SO:0000261 "glycyl_tRNA"` or a gene type such as `SO:0001272 "tRNA_gene"`.
+
+When annotations are processed for GO release files, the entity type is looked up in [biological_entity_mapping.yaml](https://github.com/geneontology/go-site/blob/master/metadata/biological_entity_mapping.yaml), in the `from_id` field (or, for GAF 2.2 column 12, which carries a label, in the `from_label` field):
+
+* If the entity type is found, the annotation passes, and the entity type in the GO release files is the corresponding `to_id` (GPI 2.0 column 5) and `to_label` (GAF 2.2 column 12). Examples:
+    * `SO:0001217 "protein_coding_gene"` is exported as `PR:000000001 "protein"`.
+    * `SO:0001272 "tRNA_gene"` and `SO:0000261 "glycyl_tRNA"` are exported as `SO:0000253 "tRNA"`.
+    * `SO:0000391 "U1_snRNA"` is exported as `SO:0000274 "snRNA"`.
+    * `SO:0002344 "mt_SSU_rRNA"` is exported as `SO:0002128 "mt_rRNA"`.
+* If the entity type is not found, the annotation is filtered out and is not exported in GAF and GPAD files. This includes `SO:0000704 "gene"` and `SO:0000336 "pseudogene"`, which are permitted in the GPI but deliberately absent from the mapping file (see the [GPI 2.0 entity types](https://github.com/geneontology/go-annotation/blob/master/specs/gpad-gpi-2-0.md#gpi-entity-types)).
+
+The mapping file does not define which entity types are permitted in the GPI; that is defined by the GPI 2.0 specification. An entity type that is valid but missing from the mapping file should be added to the file rather than left to be filtered.
+
+Error report (filtered annotations, by entity type): `<group>.report.md`
