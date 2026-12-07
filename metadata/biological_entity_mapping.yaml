@@ -291,3 +291,135 @@ mapping:
     from_label: scaRNA
     to_id: SO:0000655
     to_label: ncRNA
+  - from_id: SO:0000593
+    from_label: C_D_box_snoRNA
+    to_id: SO:0000275
+    to_label: snoRNA
+  - from_id: SO:0000594
+    from_label: H_ACA_box_snoRNA
+    to_id: SO:0000275
+    to_label: snoRNA
+  - from_id: SO:0000391
+    from_label: U1_snRNA
+    to_id: SO:0000274
+    to_label: snRNA
+  - from_id: SO:0000392
+    from_label: U2_snRNA
+    to_id: SO:0000274
+    to_label: snRNA
+  - from_id: SO:0000393
+    from_label: U4_snRNA
+    to_id: SO:0000274
+    to_label: snRNA
+  - from_id: SO:0000394
+    from_label: U4atac_snRNA
+    to_id: SO:0000274
+    to_label: snRNA
+  - from_id: SO:0000395
+    from_label: U5_snRNA
+    to_id: SO:0000274
+    to_label: snRNA
+  - from_id: SO:0000396
+    from_label: U6_snRNA
+    to_id: SO:0000274
+    to_label: snRNA
+  - from_id: SO:0000397
+    from_label: U6atac_snRNA
+    to_id: SO:0000274
+    to_label: snRNA
+  - from_id: SO:0000398
+    from_label: U11_snRNA
+    to_id: SO:0000274
+    to_label: snRNA
+  - from_id: SO:0000399
+    from_label: U12_snRNA
+    to_id: SO:0000274
+    to_label: snRNA
+  - from_id: SO:0000254
+    from_label: alanyl_tRNA
+    to_id: SO:0000253
+    to_label: tRNA
+  - from_id: SO:0001036
+    from_label: arginyl_tRNA
+    to_id: SO:0000253
+    to_label: tRNA
+  - from_id: SO:0000256
+    from_label: asparaginyl_tRNA
+    to_id: SO:0000253
+    to_label: tRNA
+  - from_id: SO:0000257
+    from_label: aspartyl_tRNA
+    to_id: SO:0000253
+    to_label: tRNA
+  - from_id: SO:0000258
+    from_label: cysteinyl_tRNA
+    to_id: SO:0000253
+    to_label: tRNA
+  - from_id: SO:0000259
+    from_label: glutaminyl_tRNA
+    to_id: SO:0000253
+    to_label: tRNA
+  - from_id: SO:0000260
+    from_label: glutamyl_tRNA
+    to_id: SO:0000253
+    to_label: tRNA
+  - from_id: SO:0000261
+    from_label: glycyl_tRNA
+    to_id: SO:0000253
+    to_label: tRNA
+  - from_id: SO:0000262
+    from_label: histidyl_tRNA
+    to_id: SO:0000253
+    to_label: tRNA
+  - from_id: SO:0000263
+    from_label: isoleucyl_tRNA
+    to_id: SO:0000253
+    to_label: tRNA
+  - from_id: SO:0000264
+    from_label: leucyl_tRNA
+    to_id: SO:0000253
+    to_label: tRNA
+  - from_id: SO:0000265
+    from_label: lysyl_tRNA
+    to_id: SO:0000253
+    to_label: tRNA
+  - from_id: SO:0000266
+    from_label: methionyl_tRNA
+    to_id: SO:0000253
+    to_label: tRNA
+  - from_id: SO:0000267
+    from_label: phenylalanyl_tRNA
+    to_id: SO:0000253
+    to_label: tRNA
+  - from_id: SO:0000268
+    from_label: prolyl_tRNA
+    to_id: SO:0000253
+    to_label: tRNA
+  - from_id: SO:0005857
+    from_label: selenocysteinyl_tRNA
+    to_id: SO:0000253
+    to_label: tRNA
+  - from_id: SO:0000269
+    from_label: seryl_tRNA
+    to_id: SO:0000253
+    to_label: tRNA
+  - from_id: SO:0000270
+    from_label: threonyl_tRNA
+    to_id: SO:0000253
+    to_label: tRNA
+  - from_id: SO:0000271
+    from_label: tryptophanyl_tRNA
+    to_id: SO:0000253
+    to_label: tRNA
+  - from_id: SO:0000272
+    from_label: tyrosyl_tRNA
+    to_id: SO:0000253
+    to_label: tRNA
+  - from_id: SO:0000273
+    from_label: valyl_tRNA
+    to_id: SO:0000253
+    to_label: tRNA
+  - from_id: SO:0002128
+    from_label: mt_rRNA
+    to_id: SO:0000252
+    to_label: rRNA
