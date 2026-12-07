@@ -67,7 +67,7 @@ For more details for GOC members on how to create rules, see [SOP.md](SOP.md)
  * <a href="#gorule0000063">GORULE:0000063 Annotations using ISS/ISA/ISO evidence should refer to a gene product (in the 'with' column)</a>
  * <a href="#gorule0000064">GORULE:0000064 TreeGrafter IEAs should be filtered for GO reference species</a>
  * <a href="#gorule0000065">GORULE:0000065 Annotations to term that are candidates for obsoletion should be produce a warning</a>
- * <a href="#gorule0000066">GORULE:0000066 Annotations to entities whose type is not in biological_entity_mapping.yaml are filtered</a>
+ * <a href="#gorule0000066">GORULE:0000066 Annotations entities are converted to gene products as described by the biological_entity_mapping.yaml file</a>
 
 
 
@@ -1053,7 +1053,7 @@ Error report: <group>.report.md
 
 <a name="gorule0000066"/>
 
-## Annotations to entities whose type is not in biological_entity_mapping.yaml are filtered
+## Annotations entities are converted to gene products as described by the biological_entity_mapping.yaml file
 
  * id: [GORULE:0000066](https://github.com/geneontology/go-site/blob/master/metadata/rules/gorule-0000066.md)
  * status: proposed
