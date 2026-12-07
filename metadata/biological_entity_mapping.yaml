@@ -193,8 +193,8 @@ mapping:
     to_label: snoRNA
   - from_id: SO:0002344
     from_label: mt_SSU_rRNA
-    to_id: SO:0000252
-    to_label: rRNA
+    to_id: SO:0002128
+    to_label: mt_rRNA
   - from_id: SO:0000378
     from_label: DsrA_RNA
     to_id: SO:0000655
@@ -217,8 +217,8 @@ mapping:
     to_label: rRNA
   - from_id: SO:0002345
     from_label: mt_LSU_rRNA
-    to_id: SO:0000252
-    to_label: rRNA
+    to_id: SO:0002128
+    to_label: mt_rRNA
   - from_id: SO:0000407
     from_label: cytosolic_18S_rRNA
     to_id: SO:0000252
@@ -265,12 +265,12 @@ mapping:
     to_label: ncRNA
   - from_id: SO:0002129
     from_label: mt_tRNA
-    to_id: SO:0000253
-    to_label: tRNA
+    to_id: SO:0002129
+    to_label: mt_tRNA
   - from_id: SO:0002363
     from_label: mt_rRNA_gene
-    to_id: SO:0000252
-    to_label: rRNA
+    to_id: SO:0002128
+    to_label: mt_rRNA
   - from_id: SO:0002185
     from_label: bidirectional_promoter_lncRNA_gene
     to_id: SO:0001877
@@ -421,5 +421,5 @@ mapping:
     to_label: tRNA
   - from_id: SO:0002128
     from_label: mt_rRNA
-    to_id: SO:0000252
-    to_label: rRNA
+    to_id: SO:0002128
+    to_label: mt_rRNA
