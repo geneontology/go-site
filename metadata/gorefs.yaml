@@ -48,7 +48,7 @@
   is_obsolete: false
   year: 2001
 - id: GO_REF:0000004
-  title: Gene Ontology annotation based on UniProtKB keyword mapping
+  title: OBSOLETE Gene Ontology annotation based on UniProtKB keyword mapping
   description: |-
     Transitive assignments using UniProtKB keywords. The UniProtKB keyword
     controlled vocabulary has been created and used by the UniProt Knowledgebase
@@ -68,18 +68,15 @@
     correspondence. The translation table between GO terms and UniProtKB keywords is
     maintained by the UniProt-GOA team and available at
     http://www.geneontology.org/external2go/uniprotkb_kw2go.
+
+    Replaced by GO_REF:0000043.
   comments:
     - Formerly GOA:spkw.
   alt_id:
     - GO_REF:0000009
     - GO_REF:0000013
   authors: GOA Curators
-  external_accession:
-    - MGI:1354194
-    - J:60000
-    - ZFIN:ZDB-PUB-020723-1
-    - SGD_REF:S000124038
-  is_obsolete: false
+  is_obsolete: true
   year: 2000
 - id: GO_REF:0000006
   title: OBSOLETE Gene Ontology annotation by the MGI curatorial staff, Mouse Locus
@@ -815,6 +812,11 @@
     http://www.geneontology.org/external2go/uniprotkb_kw2go. 
     Note that this pipeline was formally run for all species, but is now restricted to viruses (NCBITaxon:10239).
   authors: UniProt-GOA
+  external_accession:
+    - MGI:1354194
+    - J:60000
+    - ZFIN:ZDB-PUB-020723-1
+    - SGD_REF:S000124038
   year: 2012
 - id: GO_REF:0000044
   title: Gene Ontology annotation based on UniProtKB/Swiss-Prot Subcellular Location
