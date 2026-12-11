@@ -33,7 +33,7 @@ mapping:
           "go_evidence":
             type: str
             required: false
-            enum: [ EXP, IBA, IBD, IC, IDA, IEA, IEP, IGC, IGI, IKR, IMP, IPI, IRD, ISA, ISM, ISO, ISS, NAS, ND, RCA, TAS ]
+            enum: [ EXP, IBA, IBD, IC, IDA, IEA, IEP, IGC, IGI, IKR, IMP, IPI, HDA, HEP, HGI, HMP, and HTP, IRD, ISA, ISM, ISO, ISS, NAS, ND, RCA, TAS ]
           "allowed_reference":
              type: str
              required: true
