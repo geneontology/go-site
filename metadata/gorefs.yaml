@@ -72,9 +72,6 @@
     Replaced by GO_REF:0000043.
   comments:
     - Formerly GOA:spkw.
-  alt_id:
-    - GO_REF:0000009
-    - GO_REF:0000013
   authors: GOA Curators
   is_obsolete: true
   year: 2000
@@ -811,6 +808,9 @@
     table between GO terms and UniProtKB keywords is maintained by the EBI GOA team and available at 
     http://www.geneontology.org/external2go/uniprotkb_kw2go. 
     Note that this pipeline was formally run for all species, but is now restricted to viruses (NCBITaxon:10239).
+  alt_id:
+    - GO_REF:0000009
+    - GO_REF:0000013
   authors: UniProt-GOA
   external_accession:
     - MGI:1354194
