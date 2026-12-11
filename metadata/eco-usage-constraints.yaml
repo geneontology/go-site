@@ -166,7 +166,7 @@ eco_usage_constraints:
       - entity_type: *molecular_function
   - eco_id: ECO:0000501
     go_evidence: IEA
-    allowed_reference: 
+    allowed_reference: GO_REF:0000(002|003|041|043|044|104|107|108|115|116|117|118|120)$
     with_presence: mandatory
     with_structure: simple
     with_entities:
@@ -181,7 +181,7 @@ eco_usage_constraints:
       - entity_type: *rna      
   - eco_id: ECO:0007322
     go_evidence: IEA
-    allowed_reference: 
+    allowed_reference: GO_REF:0000(002|003|041|043|044|104|107|108|115|116|117|118|120)$
     with_presence: mandatory
     with_structure: simple
     with_entities:
