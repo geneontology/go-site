@@ -125,7 +125,7 @@ eco_usage_constraints:
       - entity_type: *rna
   - eco_id: ECO:0000250
     go_evidence: ISS
-    allowed_reference: (GO_REF:0000(024|027|110|122))|(PMID:[0-9]+)
+    allowed_reference: (GO_REF:0000(008|024|027|110|122))|(PMID:[0-9]+)
     with_presence: mandatory
     with_structure: simple
     with_entities:
@@ -133,8 +133,6 @@ eco_usage_constraints:
       - entity_type: *protein
       - entity_type: *protein_complex
       - entity_type: *rna
-    allowed_references:
-      - GO_REF:0000(024|030|008|027|028|110|122)$
   - eco_id: ECO:0000266
     go_evidence: ISO
     allowed_reference: (GO_REF:0000(024|096|008|101|119|121|122))|(PMID:[0-9]+)
@@ -290,7 +288,7 @@ eco_usage_constraints:
     with_presence: disallowed
   - eco_id: ECO:0007005
     go_evidence: HDA
-    allowed_reference: PMID:[0-9]+
+    allowed_reference: (GO_REF:0000(052|054|109))|(PMID:[0-9]+)
     with_presence: disallowed
   - eco_id: ECO:0007007
     go_evidence: HEP
@@ -304,7 +302,7 @@ eco_usage_constraints:
     with_entities:
       - entity_type: *protein_complex
   - eco_id: ECO:0005544
-    go_evidence: IS0
+    go_evidence: ISO
     allowed_reference: GO_REF:0000114$
     with_presence: mandatory
   - eco_id: ECO:0005546
