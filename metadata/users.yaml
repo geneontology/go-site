@@ -59,6 +59,9 @@
       go:
         allow-admin: true
         allow-edit: true
+    sabe:
+      - role: admin
+        scope: global
   groups:
     - 'http://geneontology.org'
     - 'http://planteome.org'
@@ -263,6 +266,9 @@
       go:
         allow-edit: true
         allow-admin: true
+    sabe:
+      - role: admin
+        scope: global
   groups:
     - 'http://geneontology.org'
   nickname: 'Pascale Gaudet'
