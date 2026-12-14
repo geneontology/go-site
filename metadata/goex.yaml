@@ -1216,9 +1216,9 @@ organisms:
     common_name_uniprot: African clawed frog
     code_uniprot: XENLA
     code_goc:
-    group: XenBase
+    group: Xenbase
     uniprot_proteome_id: uniprot.proteome:UP000186698
-    mod_id_space: XenBase
+    mod_id_space: Xenbase
   - taxon_id: NCBITaxon:8364
     taxonomic_group: NCBITaxon:7742
     full_name: Xenopus tropicalis
@@ -1226,9 +1226,9 @@ organisms:
     common_name_uniprot: Western clawed frog
     code_uniprot: XENTR
     code_goc:
-    group: XenBase
+    group: Xenbase
     uniprot_proteome_id: uniprot.proteome:UP000008143
-    mod_id_space: XenBase
+    mod_id_space: Xenbase
   - taxon_id: NCBITaxon:284591
     taxonomic_group: NCBITaxon:4751
     full_name: Yarrowia lipolytica
