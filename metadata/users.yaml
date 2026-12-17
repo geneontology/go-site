@@ -1675,6 +1675,9 @@
       go:
         allow-admin: true
         allow-edit: true
+    sabe:
+      - role: admin
+        scope: global
   comment: 'GOC:kva is also used; occasionally MAH goes through and updates to GOC:kmv'
   groups:
     - 'http://www.wormbase.org'
