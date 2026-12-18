@@ -1,15 +1,16 @@
 
 ## Notes
 
-### Arabidopsis (TAIR) and zebrafish (ZFIN) annotation files now come from GOEx
+### Arabidopsis (TAIR), tomato (SGN) and zebrafish (ZFIN) annotation files now come from GOEx
 
-From this release, the source files for `tair.gaf` and `zfin.gaf` are the
-UniProt-produced GOEx files built on the UniProt reference proteomes
-(`ARATH_3702_UP000006548.gaf.gz`, `DANRE_7955_UP000000437.gaf.gz`). They
-replace the files previously provided directly by TAIR and ZFIN
-(go-site#2652). This is in preparation for the first full GOEx release
-(2026-06-19), in which the remaining species move to GOEx; Arabidopsis and
-zebrafish were migrated ahead of the others. Annotations made by TAIR and ZFIN are still attributed to them
+From this release, the source files for `tair.gaf`, `sgn.gaf` and `zfin.gaf`
+are the UniProt-produced GOEx files built on the UniProt reference proteomes
+(`ARATH_3702_UP000006548.gaf.gz`, `SOLLC_4081_UP000004994.gaf.gz`,
+`DANRE_7955_UP000000437.gaf.gz`). They replace the files previously provided
+directly by TAIR, SGN and ZFIN (go-site#2652). This is in preparation for the
+first full GOEx release (2026-06-19), in which the remaining species move to
+GOEx; Arabidopsis, tomato and zebrafish were migrated ahead of the others.
+Annotations made by TAIR and ZFIN are still attributed to them
 (`assigned_by`), but the files are built differently, so annotation counts
 change noticeably. Users tracking these species over time should treat
 2026-03-25 as a break in the series.
@@ -60,6 +61,15 @@ Lines assigned by ZFIN fell from 163,304 to 29,724 (−133,580):
     genes (3,683 lines) and miRNA genes (571 lines); mostly ND (2,673) and
     IMP (1,183)
   - the remainder are changes on genes still in the file
+
+#### SGN (NCBITaxon:4081)
+
+SGN is no longer actively maintaining GO annotations for tomato, and the GOA
+team at UniProt has taken over responsibility for tomato annotations. The
+tomato file now contains annotations maintained by GOA and other contributing
+groups. The 1,346 annotations previously provided by SGN, most of them based
+on experimental evidence, are not included in this file. We are grateful to
+the SGN curators for their work on tomato gene function.
 
 ## Errata
 
